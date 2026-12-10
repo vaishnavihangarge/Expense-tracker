@@ -1,0 +1,22 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #f2f4f8; color: #1f2933; padding: 16px; }
+main { max-width: 640px; margin: auto; }
+h1 { text-align: center; margin: 12px 0 20px; }
+h2 { font-size: 1.1rem; margin-bottom: 12px; }
+.summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 16px; }
+.summary div, .card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px #0001; }
+.summary div { padding: 12px; text-align: center; overflow-wrap: anywhere; }
+.summary span { display: block; font-size: .85rem; color: #667; }
+.card { padding: 16px; margin-bottom: 16px; }
+input, select, button { width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccd; border-radius: 6px; font: inherit; }
+button { background: #4f46e5; color: #fff; border: 0; cursor: pointer; }
+.plus { color: #15803d; }
+.minus { color: #b91c1c; }
+ul { list-style: none; }
+li { display: flex; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid #eee; }
+li .info { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+li small { display: block; color: #667; }
+li button { width: auto; margin: 0; padding: 6px 10px; }
+li .del { background: #b91c1c; }
+.bar-row { margin-bottom: 10px; font-size: .9rem; }
+.bar { height: 8px; background: #4f46e5; border-radius: 4px; margin-top: 4px; }
