@@ -14,5 +14,5 @@ Open `index.html` in any modern browser.
 ## Built with
 HTML, CSS, JavaScript
 
-## Team
-Team name and member names here
+## Author 
+Vaishnavi Hangarge
