@@ -15,4 +15,4 @@ Open `index.html` in any modern browser.
 HTML, CSS, JavaScript
 
 ## Author 
-Vaishnavi Hangarge
+Vaishnavi Hangarge.
